@@ -1,1 +1,1 @@
-May God bless you and protect you!
+Doing impossible with Him!
