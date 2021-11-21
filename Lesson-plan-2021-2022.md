@@ -25,7 +25,7 @@
 Бекенд: C#/.NET5  
 База данных: MS SQL 2019 + Entity Framework  
 Фронтенд: HTML/CSS/Bootstrap/React JS  
-Configuration: Azure Key Vault  
+Configuration Storage: Azure Key Vault  
 IDE: VS Code, VS Community  
 Source control: GitHub  
 
