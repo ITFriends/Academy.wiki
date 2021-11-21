@@ -1,1 +1,1 @@
-God blesses you!
+May God bless you and protect you!
